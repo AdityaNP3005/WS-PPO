@@ -1,0 +1,33 @@
+# Python / editors / OS
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+.DS_Store
+
+# Environments & caches
+.venv/
+.cache/
+
+# Local-only tooling, internal docs, and lab configs (never pushed to public GitHub)
+local/
+AGENTS.md
+CLAUDE.md
+.scratch/
+.env.local
+
+# Training, evaluation, video, and binary run outputs
+logs/
+results*/
+eval_outputs/
+play_outputs/
+comparisons/
+camera_probe/
+*.zip
+*.pkl
+*.npz
+*.mp4
+*.avi
+*.mov
+*.tfevents*
+*.log
